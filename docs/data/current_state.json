@@ -1,67 +1,37 @@
 {
-  "generated_at": "2026-12-19T20:31:51Z",
-  "network_avg_delay_s": 4.2,
-  "n_routes_reporting": 6,
+  "generated_at": "2026-12-19T23:32:52Z",
+  "network_avg_delay_s": -15.6,
+  "n_routes_reporting": 3,
   "routes": [
     {
-      "route_id": "7",
-      "n_trips_observed": 3,
-      "n_stop_updates": 72,
-      "n_skipped": 3,
-      "avg_delay_s": 104.4,
-      "max_delay_s": 360,
-      "snapshot_ts": 1797712311,
-      "route_name": "7"
-    },
-    {
-      "route_id": "5",
-      "n_trips_observed": 7,
-      "n_stop_updates": 193,
-      "n_skipped": 7,
-      "avg_delay_s": 5.3,
-      "max_delay_s": 109,
-      "snapshot_ts": 1797712311,
-      "route_name": "5"
-    },
-    {
-      "route_id": "C4",
-      "n_trips_observed": 7,
-      "n_stop_updates": 206,
+      "route_id": "T3",
+      "n_trips_observed": 2,
+      "n_stop_updates": 28,
       "n_skipped": 0,
-      "avg_delay_s": -5.8,
-      "max_delay_s": 127,
-      "snapshot_ts": 1797712311,
-      "route_name": "C4"
-    },
-    {
-      "route_id": "T1",
-      "n_trips_observed": 16,
-      "n_stop_updates": 384,
-      "n_skipped": 0,
-      "avg_delay_s": -19.0,
-      "max_delay_s": 95,
-      "snapshot_ts": 1797712311,
-      "route_name": "T1"
+      "avg_delay_s": -5.4,
+      "max_delay_s": 50,
+      "snapshot_ts": 1797723172,
+      "route_name": "T3"
     },
     {
       "route_id": "T2",
-      "n_trips_observed": 13,
-      "n_stop_updates": 234,
+      "n_trips_observed": 4,
+      "n_stop_updates": 72,
       "n_skipped": 0,
-      "avg_delay_s": -28.4,
-      "max_delay_s": 101,
-      "snapshot_ts": 1797712311,
+      "avg_delay_s": -13.4,
+      "max_delay_s": 54,
+      "snapshot_ts": 1797723172,
       "route_name": "T2"
     },
     {
-      "route_id": "T3",
-      "n_trips_observed": 11,
-      "n_stop_updates": 154,
+      "route_id": "T1",
+      "n_trips_observed": 6,
+      "n_stop_updates": 144,
       "n_skipped": 0,
-      "avg_delay_s": -31.1,
-      "max_delay_s": 41,
-      "snapshot_ts": 1797712311,
-      "route_name": "T3"
+      "avg_delay_s": -28.0,
+      "max_delay_s": 55,
+      "snapshot_ts": 1797723172,
+      "route_name": "T1"
     }
   ],
   "alerts": []
